@@ -19,3 +19,4 @@ jobs:
         with:
           name: bridge-mod-jar
           path: build/libs/*.jar
+      - run: sed -i '/p.swing(/d' src/main/java/com/example/bridge/BridgeMod.java

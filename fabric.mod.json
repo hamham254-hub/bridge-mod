@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "bridge-mod",
+  "version": "1.35.0",
+  "name": "Bridge Mod",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.bridge.BridgeMod", "com.example.bridge.BambooMod", "com.example.bridge.MacroMod"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "fabric-api": "*" }
+}

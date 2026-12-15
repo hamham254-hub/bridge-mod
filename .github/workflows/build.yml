@@ -1,5 +1,8 @@
 name: build
-on: [push, workflow_dispatch]
+on:
+  push:
+  workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -12,11 +15,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.6.1
-      - run: unzip -o bridge-mod.zip
-      - run: sed -i '/p.swing(/d' src/main/java/com/example/bridge/BridgeMod.java
       - run: gradle build
       - uses: actions/upload-artifact@v4
         with:
-          name: bridge-mod-jar
+          name: bridge-mod
           path: build/libs/*.jar
-      - run: sed -i '/p.swing(/d' src/main/java/com/example/bridge/BridgeMod.java
